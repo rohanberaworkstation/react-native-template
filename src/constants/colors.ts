@@ -1,0 +1,38 @@
+export const colors = {
+  light: {
+    background: '#FFFFFF',
+    text: '#1A1A1A',
+    primary: '#007AFF',
+    secondary: '#5856D6',
+    accent: '#FF9500',
+    border: '#E5E5EA',
+    card: '#F8F8F8',
+    error: '#FF3B30',
+    success: '#34C759',
+    warning: '#FFD60A',
+    muted: '#8E8E93',
+    messageSent: '#DCF8C6',
+    messageReceived: '#F1F0F0',
+    inputBackground: '#F2F2F7',
+    timestamp: '#A1A1A1',
+  },
+  dark: {
+    background: '#1C1C1E',
+    text: '#F2F2F7',
+    primary: '#0A84FF',
+    secondary: '#5E5CE6',
+    accent: '#FF9F0A',
+    border: '#3A3A3C',
+    card: '#2C2C2E',
+    error: '#FF453A',
+    success: '#30D158',
+    warning: '#FFD60A',
+    muted: '#8E8E93',
+    messageSent: '#054640',
+    messageReceived: '#262626',
+    inputBackground: '#2C2C2E',
+    timestamp: '#8E8E93',
+  },
+};
+
+export type Colors = (typeof colors)[keyof typeof colors];
